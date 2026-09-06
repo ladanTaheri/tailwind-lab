@@ -312,11 +312,17 @@
   .relative {
     position: relative;
   }
+  .top-0 {
+    top: 0;
+  }
   .top-1 {
     top: var(--spacing);
   }
   .top-20 {
     top: calc(var(--spacing) * 20);
+  }
+  .right-0 {
+    right: 0;
   }
   .right-1 {
     right: var(--spacing);
@@ -326,6 +332,9 @@
   }
   .left-3 {
     left: calc(var(--spacing) * 3);
+  }
+  .z-0 {
+    z-index: 0;
   }
   .container {
     width: 100%;
@@ -446,9 +455,6 @@
   .min-h-18 {
     min-height: calc(var(--spacing) * 18);
   }
-  .min-h-32 {
-    min-height: calc(var(--spacing) * 32);
-  }
   .min-h-70 {
     min-height: calc(var(--spacing) * 70);
   }
@@ -458,29 +464,8 @@
   .min-h-screen {
     min-height: 100vh;
   }
-  .w-1 {
-    width: var(--spacing);
-  }
-  .w-4 {
-    width: calc(var(--spacing) * 4);
-  }
-  .w-5 {
-    width: calc(var(--spacing) * 5);
-  }
-  .w-8 {
-    width: calc(var(--spacing) * 8);
-  }
-  .w-12 {
-    width: calc(var(--spacing) * 12);
-  }
   .w-14 {
     width: calc(var(--spacing) * 14);
-  }
-  .w-15 {
-    width: calc(var(--spacing) * 15);
-  }
-  .w-20 {
-    width: calc(var(--spacing) * 20);
   }
   .w-32 {
     width: calc(var(--spacing) * 32);
@@ -907,9 +892,6 @@
   }
   .p-10 {
     padding: calc(var(--spacing) * 10);
-  }
-  .px-0 {
-    padding-inline: 0;
   }
   .px-2 {
     padding-inline: calc(var(--spacing) * 2);
@@ -2312,6 +2294,27 @@
       outline-color: color-mix(in oklab, var(--color-violet-custom-400) 40%, transparent);
     }
   }
+}
+.off-canvas {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 50;
+  display: flex;
+  height: 100dvh;
+  width: calc(3 / 4 * 100%);
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--spacing) * 8);
+  background-color: var(--color-white);
+  padding-top: calc(var(--spacing) * 20);
+  transition-property: all;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+  --tw-duration: 500ms;
+  transition-duration: 500ms;
+  --tw-ease: var(--ease-in-out);
+  transition-timing-function: var(--ease-in-out);
 }
 @property --tw-border-style {
   syntax: "*";

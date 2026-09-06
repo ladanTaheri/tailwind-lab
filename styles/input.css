@@ -145,3 +145,7 @@
 .course-input{
     @apply mb-4 w-full max-w-md py-3 bg-white rounded-xl placeholder:text-violet-custom-200 placeholder:text-sm shadow-sm shadow-violet-custom-600/15 focus:outline focus:outline-violet-custom-400/40 focus:shadow-md focus:shadow-violet-custom-600/40;
 }
+.off-canvas{
+    @apply fixed top-0 right-0 flex flex-col bg-white w-3/4
+     h-dvh pt-20 items-center z-50 gap-8 transition-all duration-500 ease-in-out;
+}

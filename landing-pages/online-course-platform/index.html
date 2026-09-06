@@ -6,27 +6,40 @@
     <title>online Course Platform</title>
     <link rel="stylesheet" href="../../styles/output.css" />
     <link rel="stylesheet" href="../../assets/font-awesome-7/css/all.min.css" />
+    <script src="js/index.js" defer></script>
   </head>
   <body>
     <div class="container mx-auto p-0 sm:p-2 lg:p-4">
       <header>
         <nav class="container-custom flex items-center justify-between">
-          <div class="flex items-center justify-between gap-8">
-            <img
-              src="images/logo.png"
-              alt="TOP Learn"
-              class="w-36 h-auto cursor-pointer"
-            />
-            <ul
-              class="capitalize hidden lg:flex gap-5 text-black-violet-custom text-base font-semibold"
-            >
-              <li class="link"><a href="#">courses</a></li>
-              <li class="link"><a href="#">categories</a></li>
-              <li class="link"><a href="#">instructors</a></li>
-              <li class="link"><a href="#">blog</a></li>
-              <li class="link"><a href="#">about us</a></li>
-            </ul>
-          </div>
+          <img
+            src="images/logo.png"
+            alt="TOP Learn"
+            class="w-36 h-auto cursor-pointer"
+          />
+          <ul
+            class="main-menu capitalize  hidden lg:flex gap-5 text-black-violet-custom text-base font-semibold"
+          >
+            <li class="off-canvas-detail hidden">
+              <button
+                class="close-menu text-black-violet-custom lg:hidden cursor-pointer absolute top-0 right-0 p-8"
+              >
+                <i class="fa fa-close"></i>
+              </button>
+              <img
+                src="images/logo.png"
+                alt="TOP Learn"
+                class="w-36 h-auto cursor-pointer"
+              />
+            </li>
+
+            <li class="link"><a href="#">courses</a></li>
+            <li class="link"><a href="#">categories</a></li>
+            <li class="link"><a href="#">instructors</a></li>
+            <li class="link"><a href="#">blog</a></li>
+            <li class="link"><a href="#">about us</a></li>
+          </ul>
+
           <div class="capitalize text-base font-semibold flex gap-1.5">
             <button
               class="bg-violet-custom-500 rounded-full py-3 px-3 hidden md:flex cursor-pointer text-violet-custom-800 hover:text-violet-custom-400"
@@ -39,7 +52,9 @@
               >log in</a
             >
             <a href="#" class="btn-primary hidden lg:flex">sign up</a>
-            <button class="py-2 px-3 text-black-violet-custom flex lg:hidden">
+            <button
+              class="toggler py-2 px-3 text-black-violet-custom flex lg:hidden cursor-pointer"
+            >
               <i class="fa fa-bars"></i>
             </button>
           </div>
@@ -66,7 +81,7 @@
                 Discover thousands of online courses and learn new skills from
                 expert instructors around the world.
               </p>
-              <form class="relative">
+              <form class="relative z-0">
                 <input
                   type="text"
                   placeholder="What do you want to learn?"
@@ -390,10 +405,10 @@
                 <div class="flex items-baseline gap-2">
                   <img
                     src="images/teacher-7-w.jpeg"
-                    alt="Laurine Rice"
+                    alt="Emily Davis"
                     class="teacher-pic"
                   />
-                  <p>Laurine Rice</p>
+                  <p>Emily Davis</p>
                 </div>
                 <p class="text-violet-custom-800/50">
                   <i class="fa-solid fa-star text-amber-400 mr-0.5"></i> 3.7
