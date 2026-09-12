@@ -1958,9 +1958,10 @@
   }
 }
 .category-card {
+  width: calc(50% - 6px);
   cursor: pointer;
   border-radius: var(--radius-xl);
-  padding-inline: calc(var(--spacing) * 7);
+  padding-inline: calc(var(--spacing) * 4);
   padding-top: calc(var(--spacing) * 6);
   padding-bottom: calc(var(--spacing) * 4);
   text-align: center;
@@ -1980,6 +1981,9 @@
       --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
       box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
     }
+  }
+  @media (width >= 40rem) {
+    width: auto;
   }
   @media (width >= 80rem) {
     flex-grow: 1;
