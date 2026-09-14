@@ -2008,7 +2008,6 @@
 .card-popular {
   position: relative;
   width: calc(var(--spacing) * 70);
-  max-width: calc(var(--spacing) * 82);
   cursor: pointer;
   border-bottom-right-radius: var(--radius-2xl);
   border-bottom-left-radius: var(--radius-2xl);
@@ -2044,6 +2043,9 @@
     }
   }
   @media (width >= 48rem) {
+    max-width: 100%;
+  }
+  @media (width >= 80rem) {
     flex-grow: 1;
   }
 }
@@ -2137,7 +2139,6 @@
   position: relative;
   width: calc(var(--spacing) * 70);
   max-width: var(--container-md);
-  flex-grow: 1;
   cursor: pointer;
   border-bottom-right-radius: var(--radius-2xl);
   border-bottom-left-radius: var(--radius-2xl);
@@ -2171,6 +2172,12 @@
         --tw-shadow-color: color-mix(in oklab, var(--color-violet-100) var(--tw-shadow-alpha), transparent);
       }
     }
+  }
+  @media (width >= 48rem) {
+    max-width: 100%;
+  }
+  @media (width >= 80rem) {
+    flex-grow: 1;
   }
 }
 .card-blog-item-header {

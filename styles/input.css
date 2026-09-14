@@ -86,7 +86,7 @@
 }
 
 .card-popular {
-    @apply rounded-bl-2xl rounded-br-2xl shadow-xl max-w-82 w-70 shadow-violet-50 hover:shadow-2xl hover:shadow-violet-100 relative transition-all duration-300 cursor-pointer hover:-translate-y-1 md:grow;
+    @apply rounded-bl-2xl rounded-br-2xl shadow-xl w-70 shadow-violet-50 hover:shadow-2xl hover:shadow-violet-100 relative transition-all duration-300 cursor-pointer hover:-translate-y-1 xl:grow md:max-w-full;
 }
 
 .card-popular-lesson {
@@ -118,7 +118,7 @@
 }
 
 .card-blog-item {
-    @apply max-w-md w-70 rounded-bl-2xl rounded-br-2xl shadow-xl shadow-violet-50 hover:shadow-2xl hover:shadow-violet-100 relative transition-all duration-300 cursor-pointer hover:-translate-y-1 grow;
+    @apply max-w-md w-70 rounded-bl-2xl rounded-br-2xl shadow-xl shadow-violet-50 hover:shadow-2xl hover:shadow-violet-100 relative transition-all duration-300 cursor-pointer hover:-translate-y-1 xl:grow md:max-w-full;
 }
 
 .card-blog-item-header {
