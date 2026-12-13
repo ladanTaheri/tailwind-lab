@@ -19,6 +19,10 @@ A responsive blog section built with HTML and Tailwind CSS. It features a clean 
 - Tailwind CSS
 - Font Awesome
 
+## live demo 
+
+https://ladantaheri.github.io/tailwind-lab/sections/blog-section/
+
 ## Preview
 
 Add a screenshot of the component inside the `preview` folder.
