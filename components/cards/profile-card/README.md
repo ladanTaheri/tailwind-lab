@@ -19,6 +19,10 @@ A responsive and modern profile card component built with HTML and Tailwind CSS.
 - Tailwind CSS
 - Font Awesome
 
+## live demo 
+https://ladantaheri.github.io/tailwind-lab/components/cards/profile-card/
+
+
 ## Preview
 
 Add a screenshot of the component inside the `preview` folder.

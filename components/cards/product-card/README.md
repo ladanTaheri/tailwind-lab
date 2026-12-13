@@ -19,6 +19,12 @@ A responsive and reusable product card component built with HTML and Tailwind CS
 - Tailwind CSS
 - Font Awesome
 
+## live demo 
+
+
+https://ladantaheri.github.io/tailwind-lab/components/cards/product-card/
+
+
 ## Preview
 
 Add a screenshot of the component inside the `preview` folder.

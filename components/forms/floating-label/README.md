@@ -26,6 +26,11 @@ A clean and responsive floating label form built with Tailwind CSS.
 
 Add a screenshot of the component inside the `preview` folder.
 
+## live demo 
+
+
+https://ladantaheri.github.io/tailwind-lab/components/forms/floating-label/
+
 ## Author
 
 Ladan Taheri
